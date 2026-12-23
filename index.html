@@ -4,110 +4,201 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Logesh | Portfolio</title>
-
-    <link rel="stylesheet" href="/style.css">
+    <title>Logesh M | Developer Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
 
 <body>
 
     <header>
-        <h2 class="logo">My Portfolio</h2>
-
         <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
+            <h2>LOGESH<span>.</span></h2>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#contact">Contact</a>
+            </div>
         </nav>
     </header>
 
-    <!-- Home Section -->
-    <section class="home" id="home">
-        <p>Hello, Welcome to My Portfolio</p>
+    <!-- HOME -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+            <h1>Hello, I'm <span>Logesh M</span></h1>
+            <h2>B.Tech Information Technology Student</h2>
+            <p>
+                Passionate about technology, programming and building
+                useful applications. I enjoy learning new technologies
+                and turning ideas into real-world projects.
+            </p>
 
-        <h1>I'm <span>Logesh M</span></h1>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">Explore My Projects</a>
+                <a href="#contact" class="btn outline">Contact Me</a>
+            </div>
+        </div>
 
-        <h3>IT Student | Python Developer</h3>
-
-        <p>
-            Passionate about technology, programming
-            and web development.
-        </p>
-
-        <a href="#about" class="btn">About Me</a>
-    </section>
-
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            My name is Logesh M. I am a second-year
-            B.Tech Information Technology student.
-
-            I am interested in programming, software
-            development and learning new technologies.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <div class="skills">
-            <div>HTML</div>
-            <div>CSS</div>
-            <div>Python</div>
-            <div>Java</div>
-            <div>C Programming</div>
-            <div>MySQL</div>
+        <div class="profile">
+            <img src="image.webp" alt="Logesh M Profile">
         </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects">
-        <h2>My Projects</h2>
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <p class="subtitle">GET TO KNOW ME</p>
+        <h2 class="heading">About Me</h2>
 
-        <div class="project">
-            <h3>Healthcare Appointment and Medical Record System</h3>
+        <div class="about-box">
+            <p>
+                I am Logesh M, a B.Tech Information Technology student
+                at Erode Sengunthar Engineering College, Erode.
+                I am interested in software development, database
+                management and web technologies.
+            </p>
 
             <p>
-                A database management project to manage
-                patient details, appointments and medical records.
+                I have developed projects including a Healthcare
+                Database Management System and an Event Booking
+                Management System. I am continuously improving my
+                technical knowledge and programming skills.
             </p>
-        </div>
 
-        <div class="project">
-            <h3>Personal Portfolio Website</h3>
-
-            <p>
-                A personal website to showcase my skills
-                and projects.
-            </p>
+            <div class="about-details">
+                <p><b>Name:</b> Logesh M</p>
+                <p><b>Degree:</b> B.Tech Information Technology</p>
+                <p><b>College:</b> Erode Sengunthar Engineering College</p>
+                <p><b>Location:</b> Erode, Tamil Nadu</p>
+            </div>
         </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
+    <!-- SKILLS -->
+    <section id="skills" class="section dark-section">
+        <p class="subtitle">WHAT I KNOW</p>
+        <h2 class="heading">Technical Skills</h2>
 
-        <p>Email: mlogeshcpm2007@gmail.com</p>
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">C Programming</div>
+            <div class="skill-card">Java Basics</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Database Management</div>
+            <div class="skill-card">Web Development</div>
+        </div>
+    </section>
 
-        <p>
-            LinkedIn:
-            <a href="https://www.linkedin.com/">My LinkedIn</a>
-        </p>
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+        <p class="subtitle">MY WORK</p>
+        <h2 class="heading">Featured Projects</h2>
 
-        <p>
-            GitHub:
-            <a href="https://github.com/">My GitHub</a>
-        </p>
+        <div class="project-card">
+            <h3>01. Healthcare Database Management System</h3>
+            <p>
+                A web-based hospital management application designed
+                to manage patient information, appointments, doctors,
+                medical records, prescriptions and payments.
+            </p>
+
+            <div class="tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>MySQL</span>
+            </div>
+
+            <h4>Project Screenshots</h4>
+
+            <div class="gallery">
+                <img src="Screenshot 2026-10-29 212621.webp" alt="Healthcare dashboard">
+                <img src="Screenshot 2026-10-29 212709.webp" alt="Healthcare login">
+                <img src="Screenshot 2026-10-29 212920.webp" alt="Healthcare management">
+                <img src="Screenshot 2026-10-29 213006.webp" alt="Doctor management">
+                <img src="Screenshot 2026-10-29 213055.webp" alt="Medical records">
+                <img src="Screenshot 2026-10-29 213126.webp" alt="Prescription management">
+            </div>
+        </div>
+
+        <div class="project-card">
+            <h3>02. Event Booking Management System</h3>
+            <p>
+                A project focused on managing event booking activities
+                and providing a convenient way to organize event
+                information and bookings.
+            </p>
+
+            <div class="tags">
+                <span>Web Development</span>
+                <span>Database Management</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section dark-section">
+        <p class="subtitle">MY ACADEMIC JOURNEY</p>
+        <h2 class="heading">Education</h2>
+
+        <div class="education-card">
+            <h3>B.Tech - Information Technology</h3>
+            <p>Erode Sengunthar Engineering College, Erode</p>
+            <p>Currently Pursuing</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Higher Secondary Education (12th)</h3>
+            <p>Government Higher Secondary School, Lakkapuram</p>
+            <p>Percentage: 69%</p>
+        </div>
+
+        <div class="education-card">
+            <h3>Secondary Education (10th)</h3>
+            <p>Government Higher Secondary School, Lakkapuram</p>
+            <p>Percentage: 66%</p>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section">
+        <p class="subtitle">ACHIEVEMENTS</p>
+        <h2 class="heading">Certifications</h2>
+
+        <div class="certificate-card">
+            <h3>NPTEL Certification</h3>
+            <h2>79%</h2>
+            <p>Elite + Silver Certification</p>
+            <p>National Programme on Technology Enhanced Learning</p>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section dark-section">
+        <p class="subtitle">LET'S CONNECT</p>
+        <h2 class="heading">Contact Me</h2>
+
+        <div class="contact-box">
+            <p><b>Name:</b> Logesh M</p>
+            <p><b>Location:</b> Erode, Tamil Nadu</p>
+            <p><b>LinkedIn:</b>
+                <a href="https://www.linkedin.com/in/logesh-m-5bb332422/" target="_blank">Visit My LinkedIn</a>
+            </p>
+        </div>
     </section>
 
     <footer>
-        <p>© 2026 Logesh M | All Rights Reserved</p>
+        <p>© 2026 Logesh M | Personal Portfolio</p>
+        <p>Designed & Developed by Logesh M</p>
     </footer>
 
 </body>
